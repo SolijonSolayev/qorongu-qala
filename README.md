@@ -157,4 +157,12 @@ loyiha/
 
 ---
 
-*Muallif: Solijon Solayev
+# ✨ Loyiha muallifi:
+
+## Solijon Solayev
+
+Zamonaviy texnologiyalar, avtomatlashtirish va kreativ raqamli loyihalar ustida ishlovchi dasturchi.
+
+<a href="https://github.com/SolijonSolayev">
+  <img src="https://img.shields.io/badge/GitHub-SolijonSolayev-111?style=for-the-badge&logo=github">
+</a>
