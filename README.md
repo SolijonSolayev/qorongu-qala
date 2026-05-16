@@ -17,7 +17,7 @@ va oxir-oqibat yakuniy boss bilan to'qnashadi.
 ## 🚀 Ishga tushirish
 
 ```bash
-python3 qorong_u_qala.py
+python3 qorongu_qala.py
 ```
 
 **Talablar:**
@@ -97,7 +97,7 @@ Har ikki faylda: o'yinchi statistikasi, o'yin davomiyligi, barcha harakatlar jur
 ## 🏗️ Kod arxitekturasi
 
 ```
-qorong_u_qala.py
+qorongu_qala.py
 │
 ├── C                — ANSI rang konstantalari
 ├── clr() / slow() / bar()  — yordamchi funksiyalar
@@ -139,7 +139,7 @@ qorong_u_qala.py
 
 ```
 loyiha/
-├── qorong_u_qala.py    ← asosiy o'yin fayli (tashqi kutubxona yo'q)
+├── qorongu_qala.py    ← asosiy o'yin fayli (tashqi kutubxona yo'q)
 ├── README.md           ← ushbu hujjat
 └── rpg_natija_*.txt    ← o'yin yakunida avtomatik yaratiladi
 └── rpg_natija_*.json   ← o'yin yakunida avtomatik yaratiladi
