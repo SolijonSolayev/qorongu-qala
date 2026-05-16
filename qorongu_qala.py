@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 ╔══════════════════════════════════════════════════════╗
-║       QORONG'U QAL'A — Matnli RPG O'yini            ║
+║       QORONG'U QAL'A — Matnli RPG O'yini             ║
 ║       Python Terminal RPG  |  Versiya 1.0            ║
 ╚══════════════════════════════════════════════════════╝
 """
